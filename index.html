@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#15504e">
+<meta name="format-detection" content="telephone=no">
+<title>Это тебе</title>
+<meta property="og:title" content="Это тебе">
+<meta property="og:description" content="Открой, когда будет минутка тишины">
+<meta property="og:image" content="og.jpg">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="fonts/YesevaOne.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="./assets/index-4VoSqNHZ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Bth3Nhtr.css">
+</head>
+<body>
+<canvas id="gl" aria-label="Бумажный мир, который раскрывается от прикосновений"></canvas>
+<div id="shade" aria-hidden="true"></div>
+
+<div id="intro">
+  <div class="label" id="label">
+    <span class="eyelet" aria-hidden="true"></span>
+    <h1 id="tag"></h1>
+    <button id="open" class="btn" disabled>Собираю подарок…</button>
+    <p class="soft">Лучше со звуком</p>
+  </div>
+</div>
+
+<header id="top" hidden>
+  <button id="menuBtn" class="ico" aria-label="Все сцены" aria-expanded="false"><svg viewBox="0 0 44 44"><path d="M8 29a14 14 0 0 1 28 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 5"/><circle id="sunDot" cx="8" cy="29" r="4.6" fill="currentColor"/></svg></button>
+  <div id="bf" hidden aria-live="polite"><svg viewBox="0 0 40 34" aria-hidden="true"><path d="M20 17C22 5 35 0 37 8c1 6-6 8-9 9 6 1 8 10 3 12-6 2-10-6-11-12-1 6-5 14-11 12-5-2-3-11 3-12-3-1-10-3-9-9C5 0 18 5 20 17z" fill="currentColor"/></svg><span></span></div>
+  <button id="snd" class="ico" aria-label="Выключить звук" aria-pressed="true"><svg viewBox="0 0 44 44"><path d="M12 19v6h4l6 5V14l-6 5z" fill="currentColor"/><path class="w" d="M27 17a7 7 0 0 1 0 10M31 13a13 13 0 0 1 0 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path class="x" d="M27 18l8 8m0-8l-8 8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+</header>
+
+<nav id="menu" hidden aria-label="Сцены"></nav>
+<div id="ring" aria-hidden="true"></div>
+
+<div id="foot">
+  <div id="wish" hidden aria-live="polite"><p></p></div>
+  <div id="cap" hidden></div>
+  <div id="hint" hidden aria-live="polite"><i class="g" aria-hidden="true"></i><span></span></div>
+  <div id="acts"></div>
+</div>
+
+<section id="letter" hidden aria-label="Письмо">
+  <article class="sheet">
+    <h2></h2><div class="body"></div><p class="sign"></p>
+  </article>
+  <div class="letterbar"><button id="save" class="btn ghost">Сохранить открытку</button><button id="closeLetter" class="btn">Закрыть письмо</button></div>
+</section>
+
+<section id="end" hidden><h2></h2><p></p></section>
+<section id="secret" hidden role="dialog" aria-label="Секрет"><div class="slip"><p></p><button class="btn">Спрятать обратно</button></div></section>
+<noscript>Чтобы открыть подарок, включи в браузере JavaScript.</noscript>
+<script src="content.js"></script>
+</body>
+</html>
