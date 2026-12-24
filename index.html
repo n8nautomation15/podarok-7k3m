@@ -13,20 +13,19 @@
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="preload" href="fonts/YesevaOne.woff2" as="font" type="font/woff2" crossorigin>
-  <script type="module" crossorigin src="./assets/index-ATnM8LQu.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BFzZoazc.css">
+  <script type="module" crossorigin src="./assets/index-Du9-Eadh.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-k_1QLdGX.css">
 </head>
 <body>
 <canvas id="gl" aria-label="Бумажный мир, который раскрывается от прикосновений"></canvas>
 <div id="shade" aria-hidden="true"></div>
 
 <div id="intro">
-  <div class="label" id="label">
-    <span class="eyelet" aria-hidden="true"></span>
-    <h1 id="tag"></h1>
-    <button id="open" class="btn" disabled>Собираю подарок…</button>
-    <p class="soft">Лучше со звуком</p>
-  </div>
+  <h1 id="tag" class="sr"></h1>
+  <button id="open" disabled aria-label="Открыть подарок"><span class="bud" aria-hidden="true"><svg class="l0" style="--a:8deg;--d:0.04"><use href="#pt"/></svg><svg class="l0" style="--a:59deg;--d:0.06"><use href="#pt"/></svg><svg class="l0" style="--a:111deg;--d:0.08"><use href="#pt"/></svg><svg class="l0" style="--a:162deg;--d:0.04"><use href="#pt"/></svg><svg class="l0" style="--a:214deg;--d:0.06"><use href="#pt"/></svg><svg class="l0" style="--a:265deg;--d:0.08"><use href="#pt"/></svg><svg class="l0" style="--a:317deg;--d:0.04"><use href="#pt"/></svg><svg class="l1" style="--a:34deg;--d:0.30"><use href="#pt"/></svg><svg class="l1" style="--a:94deg;--d:0.32"><use href="#pt"/></svg><svg class="l1" style="--a:154deg;--d:0.34"><use href="#pt"/></svg><svg class="l1" style="--a:214deg;--d:0.30"><use href="#pt"/></svg><svg class="l1" style="--a:274deg;--d:0.32"><use href="#pt"/></svg><svg class="l1" style="--a:334deg;--d:0.34"><use href="#pt"/></svg><svg class="l2" style="--a:12deg;--d:0.52"><use href="#pt"/></svg><svg class="l2" style="--a:84deg;--d:0.54"><use href="#pt"/></svg><svg class="l2" style="--a:156deg;--d:0.56"><use href="#pt"/></svg><svg class="l2" style="--a:228deg;--d:0.52"><use href="#pt"/></svg><svg class="l2" style="--a:300deg;--d:0.54"><use href="#pt"/></svg><i></i></span></button>
+  <p class="soft">Лучше со звуком</p>
+  <svg width="0" height="0" aria-hidden="true"><defs><linearGradient id="pg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#9c0c45"/><stop offset=".5" stop-color="#ee4a80"/><stop offset="1" stop-color="#ffc3d2"/></linearGradient></defs>
+    <symbol id="pt" viewBox="0 0 100 130"><path d="M50 129C30 112 4 88 4 52 4 20 26 5 50 9 74 5 96 20 96 52 96 88 70 112 50 129Z" fill="url(#pg)" stroke="#ffeaf0" stroke-width="1.7"/><path d="M50 122C48 90 48 60 50 24M46 112C36 90 26 66 26 34M54 112C64 90 74 66 74 34M42 106C26 88 14 68 12 48M58 106C74 88 86 68 88 48" fill="none" stroke="#8a0a3c" stroke-opacity=".2" stroke-width="1.3" stroke-linecap="round"/></symbol></svg>
 </div>
 
 <header id="top" hidden>
@@ -46,10 +45,8 @@
 </div>
 
 <section id="letter" hidden aria-label="Письмо">
-  <article class="sheet">
-    <h2></h2><div class="body"></div><p class="sign"></p>
-  </article>
-  <div class="letterbar"><button id="save" class="btn ghost">Сохранить открытку</button><button id="closeLetter" class="btn">Закрыть письмо</button></div>
+  <div class="hold"><article class="sheet"><div class="pp" aria-hidden="true"></div><div class="in"><h2></h2><div class="body"></div><div class="foot"><p class="sign"></p></div></div><img class="fl a" alt=""><img class="fl b" alt=""></article></div>
+  <div class="letterbar off"><button id="closeLetter" class="ribbon"><span>Закрыть письмо</span></button><button id="save" class="wax" aria-label="Сохранить открытку" title="Сохранить открытку"></button></div>
 </section>
 
 <section id="end" hidden><h2></h2><p></p></section>

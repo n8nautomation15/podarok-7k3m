@@ -1,3 +1,68 @@
 three.js — MIT License, © three.js authors
 Yeseva One, Marck Script, Onest — SIL Open Font License 1.1
-Музыка, звуки, 3D-модели и демо-изображения созданы для этого проекта. Мелодия «Happy Birthday to You» — общественное достояние.
+3D-модели и демо-изображения созданы для этого проекта.
+
+ЗВУК. Все записи настоящие и свободные: общественное достояние (Public Domain) или Creative Commons 0. Указывать авторов не обязательно, но мы говорим им спасибо.
+
+Музыка
+day — К. Дебюсси, «Священный и светский танцы» для арфы и струнных: Danse profane. U.S. Marine Chamber Orchestra, дирижёр Джейсон К. Феттиг, арфа Карен Гримси, 2010. Общественное достояние. https://commons.wikimedia.org/wiki/File:Danse_Profane.ogg
+photos — Ф. Шопен, Ноктюрн op. 27 № 2. Фрэнк Леви (фортепиано), Musopen. Общественное достояние. https://commons.wikimedia.org/wiki/File:Chopin_-_Nocturne_No._8_in_D-flat_major,_Op._27_No._2_(Frank_Levy).flac
+cake — «Happy Birthday to You», мелодия в общественном достоянии. Аранжировка этого проекта на живых сэмплах рояля Steinway, арфы и струнных: Versilian Studios, VCSL и VSCO 2 Community Edition, CC0. https://github.com/sgossner/VCSL https://github.com/sgossner/VSCO-2-CE
+fireworks — П. И. Чайковский, «Вальс цветов», финал. United States Air Force Band, 1996. Общественное достояние. https://commons.wikimedia.org/wiki/File:Waltz_of_the_Flowers_-_Concert_Band_-_United_States_Air_Force_Band.mp3
+night — Ф. Шуберт, Соната ля мажор D 664, часть II Andante. Пол Питман (фортепиано), Musopen. Общественное достояние. https://commons.wikimedia.org/wiki/File:Schubert_-_Piano_Sonata_No._13_in_A_major,_D664_-_II._Andante_(Paul_Pitman).flac
+lanterns — М. Равель, «Дафнис и Хлоя», рассвет. United States Air Force Band, 2000. Общественное достояние. https://commons.wikimedia.org/wiki/File:Daphnis_et_Chloé_-_Concert_Band_-_United_States_Air_Force_Band.mp3
+
+Арфа и колокольчики в звуках bloom, pop, name, catch, wishdone, chime — Versilian Studios, VCSL, CC0. https://github.com/sgossner/VCSL
+
+Звуки (Freesound, все Creative Commons 0)
+rustle — «Soft Fabric Rustle 2», IENBA. https://freesound.org/people/IENBA/sounds/850704/
+rustle — «opening_note», dalexgray. https://freesound.org/people/dalexgray/sounds/711853/
+ribbon — «Ribbon_Untie_1_Texture», hanasmusic. https://freesound.org/people/hanasmusic/sounds/841508/
+ribbon — «Soft Fabric Rustle 2», IENBA. https://freesound.org/people/IENBA/sounds/850704/
+tick — «open-cardboard-box-compartment», newagesoup. https://freesound.org/people/newagesoup/sounds/364740/
+tick — «Closing a Shoe Box», DexD73. https://freesound.org/people/DexD73/sounds/583719/
+lid — «box cardboard open part flaps», kyles. https://freesound.org/people/kyles/sounds/452567/
+open — «open-cardboard-box-compartment», newagesoup. https://freesound.org/people/newagesoup/sounds/364740/
+open — «box cardboard open part flaps», kyles. https://freesound.org/people/kyles/sounds/452567/
+open — «Closing a Shoe Box», DexD73. https://freesound.org/people/DexD73/sounds/583719/
+grow — «opening_note», dalexgray. https://freesound.org/people/dalexgray/sounds/711853/
+grow — «Paper drawn with rustle», Mafon2. https://freesound.org/people/Mafon2/sounds/360646/
+paper — «Page Turn», IENBA. https://freesound.org/people/IENBA/sounds/755251/
+flip — «Paper 1», HenKonen. https://freesound.org/people/HenKonen/sounds/757219/
+flip — «Turning page (heavy paper)», xkeril. https://freesound.org/people/xkeril/sounds/856497/
+flip — «page_flipping_b», j1987. https://freesound.org/people/j1987/sounds/573067/
+bloom, pop (бумага) — «opening_note», dalexgray. https://freesound.org/people/dalexgray/sounds/711853/
+bloom, pop (бумага) — «Page Turn», IENBA. https://freesound.org/people/IENBA/sounds/755251/
+bloom, pop (бумага) — «Page Turn Free», AardsReal. https://freesound.org/people/AardsReal/sounds/842183/
+catch — «Large bird wing flutter», anebulafont. https://freesound.org/people/anebulafont/sounds/651753/
+swirl — «Rustling leaves», Elandre01. https://freesound.org/people/Elandre01/sounds/594400/
+swirl — «leaves rustling», sarahgb55. https://freesound.org/people/sarahgb55/sounds/758395/
+fly — «Pages Flipping», ShawnyBoy. https://freesound.org/people/ShawnyBoy/sounds/166193/
+fly — «Rustling leaves», Elandre01. https://freesound.org/people/Elandre01/sounds/594400/
+match — «Match strike 03», scalywhale. https://freesound.org/people/scalywhale/sounds/423811/
+match — «MatchStrike07», kingsrow. https://freesound.org/people/kingsrow/sounds/181580/
+puff — «Candle blow», JacobEmanuelMadrid. https://freesound.org/people/JacobEmanuelMadrid/sounds/656818/
+puff — «blowing out candle», Reitanna. https://freesound.org/people/Reitanna/sounds/242867/
+puff — «Blowing Out Candle_shorter», tlcolbe. https://freesound.org/people/tlcolbe/sounds/406647/
+firework — «FRWKRec_Single Firework With City Reverb_Jaku5», jakubp.jp. https://freesound.org/people/jakubp.jp/sounds/552699/
+firework — «single firework», johnnyguitar01. https://freesound.org/people/johnnyguitar01/sounds/422079/
+firework — «Sammy's Best - Single Shot 6», sloppyjoe24. https://freesound.org/people/sloppyjoe24/sounds/325667/
+firework — «Single Firework», richwise. https://freesound.org/people/richwise/sounds/455453/
+rocket — «firework_rocket_ignition», derplayer. https://freesound.org/people/derplayer/sounds/587173/
+crackle — «Firework Crackle», LukaCafuka. https://freesound.org/people/LukaCafuka/sounds/750682/
+crackle — «Sammy's Best - Single Shot 6», sloppyjoe24. https://freesound.org/people/sloppyjoe24/sounds/325667/
+seal — «choc_unwrap_break», pbeare70. https://freesound.org/people/pbeare70/sounds/851574/
+seal — «Wax seal», Cerise_Virtuelle. https://freesound.org/people/Cerise_Virtuelle/sounds/759526/
+card — «card 02», lyndseymel. https://freesound.org/people/lyndseymel/sounds/241348/
+lantern — «Bonfire Being Lit», samararaine. https://freesound.org/people/samararaine/sounds/186374/
+lantern — «Flapping 4», NearTheAtmoshphere. https://freesound.org/people/NearTheAtmoshphere/sounds/676456/
+lantern — «Large bird wing flutter», anebulafont. https://freesound.org/people/anebulafont/sounds/651753/
+splash — «Splash 4», lurpsis. https://freesound.org/people/lurpsis/sounds/444018/
+splash — «Fish Jumping Splash 2», paulprit. https://freesound.org/people/paulprit/sounds/507091/
+фон birds — «Yet another Sunday morning in the garden», richwise. https://freesound.org/people/richwise/sounds/494828/
+фон meadow — «Summer Meadow», baryy. https://freesound.org/people/baryy/sounds/409143/
+фон evening — «Southern Summer Evening Ambience with Crickets 5», RyanKingArt. https://freesound.org/people/RyanKingArt/sounds/746366/
+фон evening — «Ambiance_Nature_Night_Cricket_Calm_Loop_Stereo», Nox_Sound. https://freesound.org/people/Nox_Sound/sounds/637083/
+фон night — «Ambiance_Nature_Night_Cricket_Calm_Loop_Stereo», Nox_Sound. https://freesound.org/people/Nox_Sound/sounds/637083/
+фон water — «Small Boat Wake on River lapping under Wooden Boardwalk», Alex_hears_things. https://freesound.org/people/Alex_hears_things/sounds/758858/
+акустика зала — «IR Estonia Nordea Hall», johnnyguitar01. https://freesound.org/people/johnnyguitar01/sounds/423803/
