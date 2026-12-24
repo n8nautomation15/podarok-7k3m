@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#1b1430">
+<meta name="format-detection" content="telephone=no">
+<title>Это тебе</title>
+<meta property="og:title" content="Это тебе">
+<meta property="og:description" content="Открой, когда будет минутка тишины">
+<meta property="og:image" content="https://n8nautomation15.github.io/podarok-7k3m/og.jpg">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.png">
+  <script type="module" crossorigin src="./assets/index-Bq--jcjO.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DQQwNL32.css">
+</head>
+<body>
+<canvas id="gl" aria-label="Вечернее озеро: фильм-поздравление"></canvas>
+<div id="shade" aria-hidden="true"></div>
+<div id="text" aria-live="polite"></div>
+
+<div id="intro">
+  <h1 id="tag"></h1>
+  <div class="go"><button id="open" class="btn in" disabled>Минутку…</button><p>Лучше со звуком</p></div>
+</div>
+
+<header id="top" hidden>
+  <button id="menuBtn" class="ico" aria-label="Все сцены" aria-expanded="false"><svg viewBox="0 0 44 44"><path d="M14 17h16M14 22h16M14 27h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  <button id="snd" class="ico" aria-label="Выключить звук" aria-pressed="true"><svg viewBox="0 0 44 44"><path d="M12 19v6h4l6 5V14l-6 5z" fill="currentColor"/><path class="w" d="M27 17a7 7 0 0 1 0 10M31 13a13 13 0 0 1 0 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="x" d="M27 18l8 8m0-8l-8 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+</header>
+<nav id="menu" hidden aria-label="Сцены"></nav>
+<div id="acts"></div>
+
+<section id="letter" hidden aria-label="Письмо">
+  <article class="sheet"><h2></h2><div class="body"></div><p class="sign"></p></article>
+  <div class="letterbar"><button id="save" class="btn ghost in">Сохранить открытку</button><button id="closeLetter" class="btn in">Закрыть письмо</button></div>
+</section>
+<section id="secret" hidden role="dialog" aria-label="Секрет"><div class="slip"><p></p><button class="btn in">Спрятать обратно</button></div></section>
+<noscript>Чтобы открыть подарок, включи в браузере JavaScript.</noscript>
+<script src="content.js"></script>
+</body>
+</html>

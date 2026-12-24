@@ -1,0 +1,4 @@
+Черновик.
+Небо и модели торта: Poly Haven, CC0. Луна: NASA SVS, общественное достояние.
+Музыка: П. И. Чайковский, «Вальс цветов», исполняет The United States Air Force Band (запись правительства США, общественное достояние).
+Шрифты: Yeseva One, Marck Script, Onest (SIL OFL 1.1). three.js (MIT).
