@@ -2,11 +2,13 @@ three.js — MIT License, © three.js authors
 Yeseva One, Marck Script, Onest — SIL Open Font License 1.1
 3D-модели и демо-изображения созданы для этого проекта.
 
-ЗВУК. Все записи настоящие и свободные: общественное достояние (Public Domain) или Creative Commons 0. Указывать авторов не обязательно, но мы говорим им спасибо.
+ЗВУК. Все записи настоящие и свободные: общественное достояние (Public Domain), Creative Commons 0 или Creative Commons Attribution 4.0. Для музыки с пометкой CC BY 4.0 автор указан обязательно, остальным авторам мы говорим спасибо.
 
 Музыка
-theme, calm — своя мелодия, сочинена для этого подарка. Живые сэмплы рояля Steinway, арфы и струнных: Versilian Studios, VCSL (https://github.com/sgossner/VCSL) и VSCO 2 CE (https://github.com/sgossner/VSCO-2-CE), CC0. Тихий пульс — «open-cardboard-box-compartment», newagesoup, CC0. https://freesound.org/people/newagesoup/sounds/364740/
-fox, foxlove — свои мелодии, сочинены для сцены с Листиком и Рябинкой. Живые сэмплы щипковых скрипок, альтов и контрабасов, флейты, кларнета, фагота, виолончелей, арфы, рояля, колокольчиков, бубна, рамочного барабана, шейкера и хлопков: Versilian Studios, VCSL и VSCO 2 Community Edition, CC0. https://github.com/sgossner/VCSL https://github.com/sgossner/VSCO-2-CE
+theme — «A Perceptible Shift», Andy G. Cohen, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). https://freemusicarchive.org/music/Andy_G_Cohen/MUL__DIV_1198/Andy_G_Cohen_-_MULDIV_-_04_-_A_Perceptible_Shift/ Изменения: взят отрывок, замкнут в петлю, выровнена громкость, тише бас.
+calm — «Warmer», Andy G. Cohen, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). https://freemusicarchive.org/music/Andy_G_Cohen/MUL__DIV_1198/Andy_G_Cohen_-_MULDIV_-_10_-_Warmer/ Изменения те же.
+fox — «A Human Being», Andy G. Cohen, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). https://freemusicarchive.org/music/Andy_G_Cohen/Through_The_Lens/Andy_G_Cohen_-_A_Human_Being/ Изменения те же.
+foxlove — «Sweet You», Loyalty Freak Music, CC0. https://loyaltyfreakmusic.com/music/melodies-with-a-beat/
 cake — «Happy Birthday to You», мелодия в общественном достоянии. Аранжировка этого проекта на живых сэмплах рояля Steinway, арфы и струнных: Versilian Studios, VCSL и VSCO 2 Community Edition, CC0. https://github.com/sgossner/VCSL https://github.com/sgossner/VSCO-2-CE
 fireworks — П. И. Чайковский, «Вальс цветов», финал. United States Air Force Band, 1996. Общественное достояние. https://commons.wikimedia.org/wiki/File:Waltz_of_the_Flowers_-_Concert_Band_-_United_States_Air_Force_Band.mp3
 lanterns — М. Равель, «Дафнис и Хлоя», рассвет. United States Air Force Band, 2000. Общественное достояние. https://commons.wikimedia.org/wiki/File:Daphnis_et_Chloé_-_Concert_Band_-_United_States_Air_Force_Band.mp3
