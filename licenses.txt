@@ -5,11 +5,9 @@ Yeseva One, Marck Script, Onest — SIL Open Font License 1.1
 ЗВУК. Все записи настоящие и свободные: общественное достояние (Public Domain) или Creative Commons 0. Указывать авторов не обязательно, но мы говорим им спасибо.
 
 Музыка
-day — К. Дебюсси, «Священный и светский танцы» для арфы и струнных: Danse profane. U.S. Marine Chamber Orchestra, дирижёр Джейсон К. Феттиг, арфа Карен Гримси, 2010. Общественное достояние. https://commons.wikimedia.org/wiki/File:Danse_Profane.ogg
-photos — Ф. Шопен, Ноктюрн op. 27 № 2. Фрэнк Леви (фортепиано), Musopen. Общественное достояние. https://commons.wikimedia.org/wiki/File:Chopin_-_Nocturne_No._8_in_D-flat_major,_Op._27_No._2_(Frank_Levy).flac
+theme, calm — своя мелодия, сочинена для этого подарка. Живые сэмплы рояля Steinway, арфы и струнных: Versilian Studios, VCSL (https://github.com/sgossner/VCSL) и VSCO 2 CE (https://github.com/sgossner/VSCO-2-CE), CC0. Тихий пульс — «open-cardboard-box-compartment», newagesoup, CC0. https://freesound.org/people/newagesoup/sounds/364740/
 cake — «Happy Birthday to You», мелодия в общественном достоянии. Аранжировка этого проекта на живых сэмплах рояля Steinway, арфы и струнных: Versilian Studios, VCSL и VSCO 2 Community Edition, CC0. https://github.com/sgossner/VCSL https://github.com/sgossner/VSCO-2-CE
 fireworks — П. И. Чайковский, «Вальс цветов», финал. United States Air Force Band, 1996. Общественное достояние. https://commons.wikimedia.org/wiki/File:Waltz_of_the_Flowers_-_Concert_Band_-_United_States_Air_Force_Band.mp3
-night — Ф. Шуберт, Соната ля мажор D 664, часть II Andante. Пол Питман (фортепиано), Musopen. Общественное достояние. https://commons.wikimedia.org/wiki/File:Schubert_-_Piano_Sonata_No._13_in_A_major,_D664_-_II._Andante_(Paul_Pitman).flac
 lanterns — М. Равель, «Дафнис и Хлоя», рассвет. United States Air Force Band, 2000. Общественное достояние. https://commons.wikimedia.org/wiki/File:Daphnis_et_Chloé_-_Concert_Band_-_United_States_Air_Force_Band.mp3
 
 Арфа и колокольчики в звуках bloom, pop, name, catch, wishdone, chime — Versilian Studios, VCSL, CC0. https://github.com/sgossner/VCSL
