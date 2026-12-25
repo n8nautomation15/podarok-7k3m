@@ -6,21 +6,24 @@
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="theme-color" content="#15504e">
 <meta name="format-detection" content="telephone=no">
-<title>Это тебе</title>
-<meta property="og:title" content="Это тебе">
-<meta property="og:description" content="Открой, когда будет минутка тишины">
+<title>Сегодня твой день</title>
+<script>/* файл не докачался (плохая связь): открываем страницу ещё раз, не больше трёх */addEventListener('error',function(e){var t=e.target;if(!t||t.tagName!=='SCRIPT')return;try{var k=+(sessionStorage.getItem('gift-try')||0);if(k<3){sessionStorage.setItem('gift-try',k+1);setTimeout(function(){location.reload()},1200*(k+1))}}catch(x){}},true)</script>
+<meta property="og:title" content="Сегодня твой день">
+<meta property="og:description" content="Открой и включи звук">
 <meta property="og:image" content="https://n8nautomation15.github.io/podarok-7k3m/og.jpg">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="preload" href="fonts/YesevaOne.woff2" as="font" type="font/woff2" crossorigin>
-  <script type="module" crossorigin src="./assets/index-sZPxf81t.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DBSnldMA.css">
+<link rel="preload" href="fonts/MarckScript.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Onest.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="./assets/index-Cc1BoEvM.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D9xRzCKc.css">
 </head>
 <body>
 <canvas id="gl" aria-label="Бумажный мир, который раскрывается от прикосновений"></canvas>
 <div id="shade" aria-hidden="true"></div>
 
-<div id="intro">
+<div id="intro" onclick="if(document.getElementById('open').disabled)this.dataset.tap=1">
   <h1 id="tag" class="sr"></h1>
   <button id="open" disabled aria-label="Открыть подарок"><span class="bud" aria-hidden="true"><svg class="l0" style="--a:8deg;--d:0.04"><use href="#pt"/></svg><svg class="l0" style="--a:59deg;--d:0.06"><use href="#pt"/></svg><svg class="l0" style="--a:111deg;--d:0.08"><use href="#pt"/></svg><svg class="l0" style="--a:162deg;--d:0.04"><use href="#pt"/></svg><svg class="l0" style="--a:214deg;--d:0.06"><use href="#pt"/></svg><svg class="l0" style="--a:265deg;--d:0.08"><use href="#pt"/></svg><svg class="l0" style="--a:317deg;--d:0.04"><use href="#pt"/></svg><svg class="l1" style="--a:34deg;--d:0.30"><use href="#pt"/></svg><svg class="l1" style="--a:94deg;--d:0.32"><use href="#pt"/></svg><svg class="l1" style="--a:154deg;--d:0.34"><use href="#pt"/></svg><svg class="l1" style="--a:214deg;--d:0.30"><use href="#pt"/></svg><svg class="l1" style="--a:274deg;--d:0.32"><use href="#pt"/></svg><svg class="l1" style="--a:334deg;--d:0.34"><use href="#pt"/></svg><svg class="l2" style="--a:12deg;--d:0.52"><use href="#pt"/></svg><svg class="l2" style="--a:84deg;--d:0.54"><use href="#pt"/></svg><svg class="l2" style="--a:156deg;--d:0.56"><use href="#pt"/></svg><svg class="l2" style="--a:228deg;--d:0.52"><use href="#pt"/></svg><svg class="l2" style="--a:300deg;--d:0.54"><use href="#pt"/></svg><i></i></span></button>
   <p class="soft">Лучше со звуком</p>
