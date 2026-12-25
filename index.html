@@ -25,11 +25,12 @@
 <link rel="preload" href="fonts/YesevaOne.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/MarckScript.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/Onest.woff2" as="font" type="font/woff2" crossorigin>
-  <script type="module" crossorigin src="./assets/index-CV3ncbWC.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-B2JOoi-0.css">
+  <script type="module" crossorigin src="./assets/index-98uHbLgd.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CrP6OMT6.css">
 </head>
 <body>
 <canvas id="gl" aria-label="Бумажный мир, который раскрывается от прикосновений"></canvas>
+<div id="card" hidden aria-live="polite"><svg class="str" viewBox="0 0 200 50" aria-hidden="true"></svg><div class="cd"><p></p><small></small></div></div>
 <div id="shade" aria-hidden="true"></div>
 
 <div id="intro" onclick="if(document.getElementById('open').disabled)this.dataset.tap=1">
@@ -44,7 +45,7 @@
 
 <header id="top" hidden>
   <button id="menuBtn" class="ico" aria-label="Все сцены" aria-expanded="false"><svg viewBox="0 0 44 44"><path d="M8 29a14 14 0 0 1 28 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 5"/><circle id="sunDot" cx="8" cy="29" r="4.6" fill="currentColor"/></svg></button>
-  <div id="bf" hidden aria-live="polite"><svg viewBox="0 0 40 34" aria-hidden="true"><path d="M20 17C22 5 35 0 37 8c1 6-6 8-9 9 6 1 8 10 3 12-6 2-10-6-11-12-1 6-5 14-11 12-5-2-3-11 3-12-3-1-10-3-9-9C5 0 18 5 20 17z" fill="currentColor"/></svg><span></span></div>
+  <button id="bf" hidden aria-label="Золотые бабочки"></button>
   <button id="snd" class="ico" aria-label="Выключить звук" aria-pressed="true"><svg viewBox="0 0 44 44"><path d="M12 19v6h4l6 5V14l-6 5z" fill="currentColor"/><path class="w" d="M27 17a7 7 0 0 1 0 10M31 13a13 13 0 0 1 0 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path class="x" d="M27 18l8 8m0-8l-8 8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
 </header>
 
@@ -64,7 +65,7 @@
 </section>
 
 <section id="end" hidden><h2></h2><p></p></section>
-<section id="secret" hidden role="dialog" aria-label="Секрет"><div class="slip"><p></p><button class="btn">Спрятать обратно</button></div></section>
+<section id="secret" hidden role="dialog" aria-label="Секрет"><div class="slip"><svg class="top" viewBox="0 0 96 84" aria-hidden="true"><g class="wl"><path d="M47 46C40 20 14 8 8 22c-4 12 10 22 24 24C16 48 12 66 22 72c10 5 22-8 25-20z" fill="#f9b033" stroke="#a85a10" stroke-width="2.400"/><path d="M39 41C34 25 18 16 14 24c-3 8 9 15 25 17zM40 53C24 52 19 62 26 66c6 3 11-5 14-13z" fill="#ffdc7c"/></g><g class="wr"><path d="M49 46C56 20 82 8 88 22c4 12-10 22-24 24 16 2 20 20 10 26-10 5-22-8-25-20z" fill="#f9b033" stroke="#a85a10" stroke-width="2.400"/><path d="M57 41C62 25 78 16 82 24c3 8-9 15-25 17zM56 53C72 52 77 62 70 66c-6 3-11-5-14-13z" fill="#ffdc7c"/></g><path d="M48 34v30M48 34c-2-8-6-11-10-12M48 34c2-8 6-11 10-12" fill="none" stroke="#5a2a1a" stroke-width="3.600" stroke-linecap="round"/></svg><p></p><button class="btn">Спрятать обратно</button></div></section>
 <noscript>Чтобы открыть подарок, включи в браузере JavaScript.</noscript>
 <script src="content.js"></script>
 </body>

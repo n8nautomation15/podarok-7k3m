@@ -6,10 +6,12 @@ Yeseva One, Marck Script, Onest — SIL Open Font License 1.1
 
 Музыка
 theme, calm — своя мелодия, сочинена для этого подарка. Живые сэмплы рояля Steinway, арфы и струнных: Versilian Studios, VCSL (https://github.com/sgossner/VCSL) и VSCO 2 CE (https://github.com/sgossner/VSCO-2-CE), CC0. Тихий пульс — «open-cardboard-box-compartment», newagesoup, CC0. https://freesound.org/people/newagesoup/sounds/364740/
+fox, foxlove — свои мелодии, сочинены для сцены с Листиком и Рябинкой. Живые сэмплы щипковых скрипок, альтов и контрабасов, флейты, кларнета, фагота, виолончелей, арфы, рояля, колокольчиков, бубна, рамочного барабана, шейкера и хлопков: Versilian Studios, VCSL и VSCO 2 Community Edition, CC0. https://github.com/sgossner/VCSL https://github.com/sgossner/VSCO-2-CE
 cake — «Happy Birthday to You», мелодия в общественном достоянии. Аранжировка этого проекта на живых сэмплах рояля Steinway, арфы и струнных: Versilian Studios, VCSL и VSCO 2 Community Edition, CC0. https://github.com/sgossner/VCSL https://github.com/sgossner/VSCO-2-CE
 fireworks — П. И. Чайковский, «Вальс цветов», финал. United States Air Force Band, 1996. Общественное достояние. https://commons.wikimedia.org/wiki/File:Waltz_of_the_Flowers_-_Concert_Band_-_United_States_Air_Force_Band.mp3
 lanterns — М. Равель, «Дафнис и Хлоя», рассвет. United States Air Force Band, 2000. Общественное достояние. https://commons.wikimedia.org/wiki/File:Daphnis_et_Chloé_-_Concert_Band_-_United_States_Air_Force_Band.mp3
 
+carousel — своя мелодия музыкальной шкатулки, живые колокольчики: Versilian Studios, VCSL, CC0. https://github.com/sgossner/VCSL Завод ключиком — «Closing a Shoe Box», DexD73, CC0. https://freesound.org/people/DexD73/sounds/583719/
 Арфа и колокольчики в звуках bloom, pop, name, catch, wishdone, chime — Versilian Studios, VCSL, CC0. https://github.com/sgossner/VCSL
 
 Звуки (Freesound, все Creative Commons 0)
